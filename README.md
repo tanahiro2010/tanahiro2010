@@ -1,7 +1,7 @@
 
 # Hi, I'm tanahiro2010 👋
 
-**Student Engineer | Backend Developer | Community Organizer**
+**Student Engineer | Backend Developer | Security Beginner**
 
 I'm a high school student and software engineer based in Hyogo, Japan.
 
