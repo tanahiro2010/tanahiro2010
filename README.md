@@ -17,45 +17,6 @@ https://tanahiro2010.com
 
 ---
 
-## 🏆 Highlights
-
-### Speaking & Community
-
-**Hono Conference Tokyo 2026**
-- Speaker — "Individual Developers, Use Hono!"
-- Core organizing team member
-- Involved in conference planning and operations
-
-**GDG Greater Kwansai**
-- Community organizer and event staff
-- Involved in events including Build with AI and Google I/O Extended Osaka
-
-**Sanda Gakuen Tech Talks 2026**
-- Founder and lead organizer
-- Bringing together students, engineers, researchers, and professionals
-- [Event Website](https://sglt.under18.dev)
-
-### Experience
-
-- **A Listed Company.** — Software Engineering Intern
-- **Fenrir Inc.** — Development Program Participant
-- **Akatsuki Project** — Selected Alpha+ Project Training Participant
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Technologies |
-|---------|-------------|--------------|
-| **ReNovel** | A web novel platform built with serverless technologies | Hono, Cloudflare Workers, D1 |
-| **Devcast** | A platform for managing and distributing technical articles | Web, APIs |
-| **Yasumi** | A LINE bot providing school closure notifications based on weather alerts | LINE, Docker |
-| **WebMCP Bridge** | Open-source tools bridging WebMCP and MCP ecosystems | TypeScript, MCP |
-
-I enjoy turning ideas into working software, from early prototypes to real-world deployments.
-
----
-
 ## 🛠 Tech Stack
 
 **Languages**
@@ -78,15 +39,6 @@ I enjoy turning ideas into working software, from early prototypes to real-world
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="160" src="https://stats.tanahiro2010.com/api?username=tanahiro2010&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
-  <img height="160" src="https://stats.tanahiro2010.com/api/top-langs/?username=tanahiro2010&layout=compact&theme=transparent&hide_border=true" alt="Most Used Languages" />
-</p>
 
 ---
 
